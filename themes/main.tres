@@ -11,5 +11,7 @@ Button/fonts/font = ExtResource("1_i7eh4")
 Button/styles/hover = ExtResource("2_78ekx")
 Button/styles/normal = ExtResource("2_78ylj")
 Button/styles/pressed = ExtResource("4_wc0q8")
+Label/font_sizes/font_size = 24
+Label/fonts/font = ExtResource("1_i7eh4")
 Label/styles/focus = ExtResource("5_7d6gw")
 Label/styles/normal = ExtResource("5_7d6gw")

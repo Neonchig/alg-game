@@ -7,15 +7,18 @@
 [ext_resource type="FontFile" uid="uid://gl2vkpcyvxth" path="res://static/FeatureMono-Regular.ttf" id="3_eqsmc"]
 [ext_resource type="StyleBox" uid="uid://crsi4t1sj84k4" path="res://style-boxes/UI/UI-container.tres" id="5_bc2vy"]
 [ext_resource type="Theme" uid="uid://bcmg4sewshom" path="res://themes/main.tres" id="5_eqsmc"]
-[ext_resource type="Texture2D" uid="uid://c7rb1yndpgfd4" path="res://textures/checkbox-checked.svg" id="6_34rxi"]
-[ext_resource type="Texture2D" uid="uid://bc2dkov2ol4fo" path="res://textures/checkbox-unchecked.svg" id="7_31p2q"]
+[ext_resource type="Texture2D" uid="uid://c7rb1yndpgfd4" path="res://textures/buttons/checkbox-checked.svg" id="6_34rxi"]
+[ext_resource type="Texture2D" uid="uid://bc2dkov2ol4fo" path="res://textures/buttons/checkbox-unchecked.svg" id="7_31p2q"]
 [ext_resource type="StyleBox" uid="uid://xlhm3bmmeae" path="res://style-boxes/buttons/fire/fire-default.tres" id="10_jjcyq"]
+[ext_resource type="Script" uid="uid://ctfnhs3cqgap6" path="res://scripts/expr.gd" id="10_rubvf"]
 [ext_resource type="StyleBox" uid="uid://dgc4a1veumf8" path="res://style-boxes/buttons/fire/fire-pressed.tres" id="11_cnk5b"]
 [ext_resource type="StyleBox" uid="uid://m76sp3f8qdh3" path="res://style-boxes/buttons/fire/fire-hovered.tres" id="12_qjd8o"]
 [ext_resource type="StyleBox" uid="uid://5ujh2abhyk4j" path="res://style-boxes/buttons/start/button-default.tres" id="13_jjcyq"]
 [ext_resource type="Texture2D" uid="uid://bhk2ua4tx2i3e" path="res://textures/math-buttons-tex/sin.png" id="13_upjak"]
 [ext_resource type="Texture2D" uid="uid://d0idnhb6q6k6j" path="res://textures/math-buttons-tex/cos.png" id="14_rubvf"]
+[ext_resource type="Texture2D" uid="uid://dgqlxkmwmpqr4" path="res://textures/buttons/direction-checked.svg" id="14_sf5pk"]
 [ext_resource type="Texture2D" uid="uid://33t6cyibeib2" path="res://textures/math-buttons-tex/tan.png" id="15_cts53"]
+[ext_resource type="Texture2D" uid="uid://cd6qn5exyo7ty" path="res://textures/buttons/direction-unchecked.svg" id="15_x65b2"]
 [ext_resource type="Texture2D" uid="uid://bape3tnfdfsk4" path="res://textures/math-buttons-tex/cot.png" id="17_l0nf2"]
 [ext_resource type="Texture2D" uid="uid://cecna3fuyy272" path="res://textures/math-buttons-tex/arcsin.png" id="18_cuqpn"]
 [ext_resource type="Texture2D" uid="uid://d33oxdb731ytx" path="res://textures/math-buttons-tex/arccos.png" id="19_sf5pk"]
@@ -51,8 +54,13 @@
 [ext_resource type="Texture2D" uid="uid://x3sthyy2l5a7" path="res://textures/math-buttons-tex/basic/dot.png" id="49_53tpi"]
 [ext_resource type="Texture2D" uid="uid://wbbtvvjgiw3h" path="res://textures/math-buttons-tex/basic/div.png" id="50_7vuoq"]
 [ext_resource type="Texture2D" uid="uid://d0t34fsmswtrx" path="res://textures/math-buttons-tex/qrt.png" id="51_efusc"]
-[ext_resource type="Texture2D" uid="uid://bksmaobbttsby" path="res://textures/math-buttons-tex/yrt.png" id="52_bdkmg"]
 [ext_resource type="Texture2D" uid="uid://dgqeetuykfyn4" path="res://textures/math-buttons-tex/basic/x.png" id="53_rubvf"]
+[ext_resource type="Texture2D" uid="uid://chgvhppklpl15" path="res://textures/math-buttons-tex/brr.png" id="54_l0nf2"]
+[ext_resource type="Texture2D" uid="uid://bouckerqnuvfo" path="res://textures/math-buttons-tex/brl.png" id="55_cuqpn"]
+[ext_resource type="Script" uid="uid://cp7o8fvevfl78" path="res://scenes/back.gd" id="58_ot8u8"]
+[ext_resource type="Texture2D" uid="uid://btg51rnbpke5h" path="res://textures/arrow-back.svg" id="59_42v5c"]
+[ext_resource type="StyleBox" uid="uid://cxjo7tf71xh6j" path="res://style-boxes/slider.tres" id="60_42v5c"]
+[ext_resource type="Script" uid="uid://b16xaa0oo6bv4" path="res://scenes/label.gd" id="61_rkxdv"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_ao8qg"]
 shader = ExtResource("3_ao8qg")
@@ -64,28 +72,185 @@ shader_parameter/hole = Vector4(0, 0, 0, 0)
 font = ExtResource("3_eqsmc")
 font_size = 20
 
-[sub_resource type="LabelSettings" id="LabelSettings_ruxhu"]
-font = ExtResource("3_eqsmc")
-font_size = 24
+[sub_resource type="InputEventKey" id="InputEventKey_lnm6s"]
+device = -1
+keycode = 4194309
+
+[sub_resource type="Shortcut" id="Shortcut_rmdx6"]
+events = [SubResource("InputEventKey_lnm6s")]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_upjak"]
-size = Vector2(1618, 66)
+size = Vector2(1618, 290)
+
+[sub_resource type="LabelSettings" id="LabelSettings_ot8u8"]
+font = ExtResource("3_eqsmc")
+font_size = 24
 
 [sub_resource type="LabelSettings" id="LabelSettings_857k7"]
 font = ExtResource("3_eqsmc")
 font_size = 32
 
+[sub_resource type="InputEventKey" id="InputEventKey_rkxdv"]
+keycode = 94
+
+[sub_resource type="Shortcut" id="Shortcut_pefr6"]
+events = [SubResource("InputEventKey_rkxdv")]
+
+[sub_resource type="InputEventKey" id="InputEventKey_rmdx6"]
+device = -1
+keycode = 88
+unicode = 120
+
+[sub_resource type="Shortcut" id="Shortcut_5kamx"]
+events = [SubResource("InputEventKey_rmdx6")]
+
+[sub_resource type="InputEventKey" id="InputEventKey_aryh5"]
+keycode = 93
+
+[sub_resource type="Shortcut" id="Shortcut_wdpcu"]
+events = [SubResource("InputEventKey_aryh5")]
+
+[sub_resource type="InputEventKey" id="InputEventKey_xn7s1"]
+keycode = 91
+
+[sub_resource type="Shortcut" id="Shortcut_efusc"]
+events = [SubResource("InputEventKey_xn7s1")]
+
+[sub_resource type="InputEventKey" id="InputEventKey_2j2qj"]
+device = -1
+keycode = 55
+unicode = 55
+
+[sub_resource type="Shortcut" id="Shortcut_53tpi"]
+events = [SubResource("InputEventKey_2j2qj")]
+
+[sub_resource type="InputEventKey" id="InputEventKey_fobdl"]
+device = -1
+keycode = 56
+unicode = 56
+
+[sub_resource type="Shortcut" id="Shortcut_3sn28"]
+events = [SubResource("InputEventKey_fobdl")]
+
+[sub_resource type="InputEventKey" id="InputEventKey_4t4d6"]
+device = -1
+keycode = 57
+unicode = 57
+
+[sub_resource type="Shortcut" id="Shortcut_o81ng"]
+events = [SubResource("InputEventKey_4t4d6")]
+
+[sub_resource type="InputEventKey" id="InputEventKey_n50p6"]
+keycode = 43
+
+[sub_resource type="Shortcut" id="Shortcut_euuqj"]
+events = [SubResource("InputEventKey_n50p6")]
+
+[sub_resource type="InputEventKey" id="InputEventKey_qlo5j"]
+device = -1
+keycode = 52
+unicode = 52
+
+[sub_resource type="Shortcut" id="Shortcut_lnm6s"]
+events = [SubResource("InputEventKey_qlo5j")]
+
+[sub_resource type="InputEventKey" id="InputEventKey_k5kfa"]
+device = -1
+keycode = 53
+unicode = 53
+
+[sub_resource type="Shortcut" id="Shortcut_aryh5"]
+events = [SubResource("InputEventKey_k5kfa")]
+
+[sub_resource type="InputEventKey" id="InputEventKey_nb8qg"]
+device = -1
+keycode = 54
+unicode = 54
+
+[sub_resource type="Shortcut" id="Shortcut_17h6r"]
+events = [SubResource("InputEventKey_nb8qg")]
+
+[sub_resource type="InputEventKey" id="InputEventKey_jm6k4"]
+device = -1
+keycode = 45
+unicode = 45
+
+[sub_resource type="Shortcut" id="Shortcut_fp06i"]
+events = [SubResource("InputEventKey_jm6k4")]
+
+[sub_resource type="InputEventKey" id="InputEventKey_0vgww"]
+device = -1
+keycode = 49
+unicode = 49
+
+[sub_resource type="Shortcut" id="Shortcut_0vgww"]
+events = [SubResource("InputEventKey_0vgww")]
+
+[sub_resource type="InputEventKey" id="InputEventKey_2sl68"]
+device = -1
+keycode = 50
+unicode = 50
+
+[sub_resource type="Shortcut" id="Shortcut_nb8qg"]
+events = [SubResource("InputEventKey_2sl68")]
+
+[sub_resource type="InputEventKey" id="InputEventKey_17h6r"]
+device = -1
+keycode = 51
+unicode = 51
+
+[sub_resource type="Shortcut" id="Shortcut_qlo5j"]
+events = [SubResource("InputEventKey_17h6r")]
+
+[sub_resource type="InputEventKey" id="InputEventKey_lwve4"]
+device = -1
+shift_pressed = true
+keycode = 56
+unicode = 42
+
+[sub_resource type="Shortcut" id="Shortcut_4t4d6"]
+events = [SubResource("InputEventKey_lwve4")]
+
+[sub_resource type="InputEventKey" id="InputEventKey_fp06i"]
+device = -1
+keycode = 4194308
+
+[sub_resource type="Shortcut" id="Shortcut_rkxdv"]
+events = [SubResource("InputEventKey_fp06i")]
+
+[sub_resource type="InputEventKey" id="InputEventKey_ot8u8"]
+keycode = 48
+
+[sub_resource type="Shortcut" id="Shortcut_jchmb"]
+events = [SubResource("InputEventKey_ot8u8")]
+
+[sub_resource type="InputEventKey" id="InputEventKey_42v5c"]
+keycode = 46
+
+[sub_resource type="Shortcut" id="Shortcut_al5d3"]
+events = [SubResource("InputEventKey_42v5c")]
+
+[sub_resource type="InputEventKey" id="InputEventKey_m6r3e"]
+
+[sub_resource type="Shortcut" id="Shortcut_fobdl"]
+events = [SubResource("InputEventKey_m6r3e")]
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_rubvf"]
-size = Vector2(306, 1082)
+size = Vector2(306, 1600)
+
+[sub_resource type="LabelSettings" id="LabelSettings_2j2qj"]
+font = ExtResource("3_eqsmc")
+font_size = 24
+font_color = Color(0, 0, 0, 1)
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_cqjag"]
 radius = 4.0
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_cts53"]
-size = Vector2(8, 1024)
+size = Vector2(320, 1600)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_l0nf2"]
-size = Vector2(1628, 8)
+size = Vector2(1628, 300)
 
 [node name="FuncQ3" type="Node2D" unique_id=2139139872]
 script = ExtResource("1_vb564")
@@ -114,12 +279,12 @@ theme_override_styles/panel = ExtResource("2_vb564")
 unique_name_in_owner = true
 position = Vector2(-24, -24)
 shape = SubResource("CircleShape2D_t6xwo")
+debug_color = Color(0.70196074, 0.025604982, 0, 0.41960785)
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=876970557]
 
 [node name="UI" type="Panel" parent="CanvasLayer" unique_id=1608770649]
 unique_name_in_owner = true
-z_index = -1
 offset_top = 1016.0
 offset_right = 1616.0
 offset_bottom = 1080.0
@@ -135,27 +300,25 @@ theme_override_constants/icon_max_width = 16
 theme_override_icons/checked = ExtResource("6_34rxi")
 theme_override_icons/unchecked = ExtResource("7_31p2q")
 
-[node name="Label" type="Label" parent="CanvasLayer/UI" unique_id=1151864178]
+[node name="Label" type="Label" parent="CanvasLayer/UI/CheckBox" unique_id=1151864178]
 layout_mode = 0
-offset_left = 40.0
-offset_top = 12.0
-offset_right = 208.0
-offset_bottom = 55.0
+offset_left = 32.0
+offset_right = 200.0
+offset_bottom = 48.0
 text = "Показывать оси
 координат"
 label_settings = SubResource("LabelSettings_a34o4")
+vertical_alignment = 1
 
-[node name="ExpressionLabel" type="Label" parent="CanvasLayer/UI" unique_id=1495887721]
+[node name="ExpressionLabel" type="HBoxContainer" parent="CanvasLayer/UI" unique_id=1477555335]
 unique_name_in_owner = true
 layout_mode = 0
-offset_left = 384.0
+offset_left = 512.0
 offset_top = 12.0
 offset_right = 1504.0
 offset_bottom = 52.0
 theme = ExtResource("5_eqsmc")
-label_settings = SubResource("LabelSettings_ruxhu")
-horizontal_alignment = 1
-vertical_alignment = 1
+script = ExtResource("10_rubvf")
 
 [node name="Button" type="Button" parent="CanvasLayer/UI" unique_id=1949434426]
 layout_mode = 0
@@ -167,16 +330,41 @@ theme_override_fonts/font = ExtResource("3_eqsmc")
 theme_override_styles/normal = ExtResource("10_jjcyq")
 theme_override_styles/pressed = ExtResource("11_cnk5b")
 theme_override_styles/hover = ExtResource("12_qjd8o")
+shortcut = SubResource("Shortcut_rmdx6")
 text = "Огонь!"
 
 [node name="Area2D" type="StaticBody2D" parent="CanvasLayer/UI" unique_id=1692339062]
+z_index = -1
 z_as_relative = false
 collision_mask = 65534
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CanvasLayer/UI/Area2D" unique_id=699787032]
+z_index = -1
 z_as_relative = false
-position = Vector2(807, 31)
+position = Vector2(807, 143)
 shape = SubResource("RectangleShape2D_upjak")
+
+[node name="Direction" type="CheckButton" parent="CanvasLayer/UI" unique_id=19369504]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 232.0
+offset_top = 8.0
+offset_right = 308.0
+offset_bottom = 56.0
+theme_override_constants/icon_max_width = 64
+theme_override_icons/checked = ExtResource("14_sf5pk")
+theme_override_icons/unchecked = ExtResource("15_x65b2")
+button_pressed = true
+expand_icon = true
+
+[node name="Label" type="Label" parent="CanvasLayer/UI/Direction" unique_id=1579789593]
+layout_mode = 0
+offset_left = 80.0
+offset_right = 240.0
+offset_bottom = 48.0
+text = "Направление"
+label_settings = SubResource("LabelSettings_ot8u8")
+vertical_alignment = 1
 
 [node name="Funcs" type="Panel" parent="CanvasLayer" unique_id=1501490164]
 unique_name_in_owner = true
@@ -344,6 +532,7 @@ theme_override_icons/icon = ExtResource("27_4t4d6")
 theme_override_styles/normal = ExtResource("23_rkxdv")
 theme_override_styles/pressed = ExtResource("24_2j2qj")
 theme_override_styles/hover = ExtResource("25_fobdl")
+shortcut = SubResource("Shortcut_pefr6")
 expand_icon = true
 
 [node name="Button4" type="Button" parent="CanvasLayer/Funcs/Button row3" unique_id=1164906822]
@@ -355,6 +544,68 @@ offset_bottom = 48.0
 theme = ExtResource("5_eqsmc")
 theme_override_constants/icon_max_width = 48
 theme_override_icons/icon = ExtResource("28_n50p6")
+expand_icon = true
+
+[node name="Button row4" type="Control" parent="CanvasLayer/Funcs" unique_id=1603950116]
+anchors_preset = 0
+offset_top = 304.0
+offset_right = 40.0
+offset_bottom = 344.0
+
+[node name="Button" type="Button" parent="CanvasLayer/Funcs/Button row4" unique_id=328149937]
+layout_mode = 0
+offset_left = 16.0
+offset_top = -8.0
+offset_right = 74.0
+offset_bottom = 48.0
+theme = ExtResource("5_eqsmc")
+theme_override_constants/icon_max_width = 48
+theme_override_icons/icon = ExtResource("51_efusc")
+expand_icon = true
+
+[node name="Button3" type="Button" parent="CanvasLayer/Funcs/Button row4" unique_id=321587721]
+layout_mode = 0
+offset_left = 88.0
+offset_top = -8.0
+offset_right = 144.0
+offset_bottom = 48.0
+theme = ExtResource("5_eqsmc")
+theme_override_constants/icon_max_width = 48
+theme_override_icons/icon = ExtResource("53_rubvf")
+theme_override_styles/normal = ExtResource("30_k5kfa")
+theme_override_styles/pressed = ExtResource("31_nb8qg")
+theme_override_styles/hover = ExtResource("32_jm6k4")
+shortcut = SubResource("Shortcut_5kamx")
+expand_icon = true
+
+[node name="Button4" type="Button" parent="CanvasLayer/Funcs/Button row4" unique_id=2030489936]
+layout_mode = 0
+offset_left = 232.0
+offset_top = -8.0
+offset_right = 288.0
+offset_bottom = 48.0
+theme = ExtResource("5_eqsmc")
+theme_override_constants/icon_max_width = 48
+theme_override_icons/icon = ExtResource("54_l0nf2")
+theme_override_styles/normal = ExtResource("30_k5kfa")
+theme_override_styles/pressed = ExtResource("31_nb8qg")
+theme_override_styles/hover = ExtResource("32_jm6k4")
+shortcut = SubResource("Shortcut_wdpcu")
+expand_icon = true
+
+[node name="Button5" type="Button" parent="CanvasLayer/Funcs/Button row4" unique_id=545695508]
+layout_mode = 0
+offset_left = 160.0
+offset_top = -8.0
+offset_right = 216.0
+offset_bottom = 48.0
+theme = ExtResource("5_eqsmc")
+theme_override_constants/icon_max_width = 48
+theme_override_icons/icon = ExtResource("55_cuqpn")
+theme_override_styles/normal = ExtResource("30_k5kfa")
+theme_override_styles/pressed = ExtResource("31_nb8qg")
+theme_override_styles/hover = ExtResource("32_jm6k4")
+shortcut = SubResource("Shortcut_efusc")
 expand_icon = true
 
 [node name="Button row5" type="Control" parent="CanvasLayer/Funcs" unique_id=368854705]
@@ -375,6 +626,7 @@ theme_override_icons/icon = ExtResource("29_qlo5j")
 theme_override_styles/normal = ExtResource("30_k5kfa")
 theme_override_styles/pressed = ExtResource("31_nb8qg")
 theme_override_styles/hover = ExtResource("32_jm6k4")
+shortcut = SubResource("Shortcut_53tpi")
 expand_icon = true
 
 [node name="Button2" type="Button" parent="CanvasLayer/Funcs/Button row5" unique_id=1478317771]
@@ -389,6 +641,7 @@ theme_override_icons/icon = ExtResource("33_0vgww")
 theme_override_styles/normal = ExtResource("30_k5kfa")
 theme_override_styles/pressed = ExtResource("31_nb8qg")
 theme_override_styles/hover = ExtResource("32_jm6k4")
+shortcut = SubResource("Shortcut_3sn28")
 expand_icon = true
 
 [node name="Button3" type="Button" parent="CanvasLayer/Funcs/Button row5" unique_id=91504952]
@@ -403,6 +656,7 @@ theme_override_icons/icon = ExtResource("34_2sl68")
 theme_override_styles/normal = ExtResource("30_k5kfa")
 theme_override_styles/pressed = ExtResource("31_nb8qg")
 theme_override_styles/hover = ExtResource("32_jm6k4")
+shortcut = SubResource("Shortcut_o81ng")
 expand_icon = true
 
 [node name="Button4" type="Button" parent="CanvasLayer/Funcs/Button row5" unique_id=1830862193]
@@ -417,6 +671,7 @@ theme_override_icons/icon = ExtResource("35_17h6r")
 theme_override_styles/normal = ExtResource("36_lwve4")
 theme_override_styles/pressed = ExtResource("37_fp06i")
 theme_override_styles/hover = ExtResource("38_rmdx6")
+shortcut = SubResource("Shortcut_euuqj")
 expand_icon = true
 
 [node name="Button row6" type="Control" parent="CanvasLayer/Funcs" unique_id=303988711]
@@ -437,6 +692,7 @@ theme_override_icons/icon = ExtResource("39_aryh5")
 theme_override_styles/normal = ExtResource("30_k5kfa")
 theme_override_styles/pressed = ExtResource("31_nb8qg")
 theme_override_styles/hover = ExtResource("32_jm6k4")
+shortcut = SubResource("Shortcut_lnm6s")
 expand_icon = true
 
 [node name="Button2" type="Button" parent="CanvasLayer/Funcs/Button row6" unique_id=599582161]
@@ -451,6 +707,7 @@ theme_override_icons/icon = ExtResource("40_xn7s1")
 theme_override_styles/normal = ExtResource("30_k5kfa")
 theme_override_styles/pressed = ExtResource("31_nb8qg")
 theme_override_styles/hover = ExtResource("32_jm6k4")
+shortcut = SubResource("Shortcut_aryh5")
 expand_icon = true
 
 [node name="Button3" type="Button" parent="CanvasLayer/Funcs/Button row6" unique_id=919420716]
@@ -465,6 +722,7 @@ theme_override_icons/icon = ExtResource("41_lnm6s")
 theme_override_styles/normal = ExtResource("30_k5kfa")
 theme_override_styles/pressed = ExtResource("31_nb8qg")
 theme_override_styles/hover = ExtResource("32_jm6k4")
+shortcut = SubResource("Shortcut_17h6r")
 expand_icon = true
 
 [node name="Button4" type="Button" parent="CanvasLayer/Funcs/Button row6" unique_id=668321228]
@@ -479,6 +737,7 @@ theme_override_icons/icon = ExtResource("42_4562q")
 theme_override_styles/normal = ExtResource("36_lwve4")
 theme_override_styles/pressed = ExtResource("37_fp06i")
 theme_override_styles/hover = ExtResource("38_rmdx6")
+shortcut = SubResource("Shortcut_fp06i")
 expand_icon = true
 
 [node name="Button row7" type="Control" parent="CanvasLayer/Funcs" unique_id=1674259734]
@@ -499,6 +758,7 @@ theme_override_icons/icon = ExtResource("43_euuqj")
 theme_override_styles/normal = ExtResource("30_k5kfa")
 theme_override_styles/pressed = ExtResource("31_nb8qg")
 theme_override_styles/hover = ExtResource("32_jm6k4")
+shortcut = SubResource("Shortcut_0vgww")
 expand_icon = true
 
 [node name="Button2" type="Button" parent="CanvasLayer/Funcs/Button row7" unique_id=538528489]
@@ -513,6 +773,7 @@ theme_override_icons/icon = ExtResource("44_weo5f")
 theme_override_styles/normal = ExtResource("30_k5kfa")
 theme_override_styles/pressed = ExtResource("31_nb8qg")
 theme_override_styles/hover = ExtResource("32_jm6k4")
+shortcut = SubResource("Shortcut_nb8qg")
 expand_icon = true
 
 [node name="Button3" type="Button" parent="CanvasLayer/Funcs/Button row7" unique_id=1477681820]
@@ -527,6 +788,7 @@ theme_override_icons/icon = ExtResource("45_o81ng")
 theme_override_styles/normal = ExtResource("30_k5kfa")
 theme_override_styles/pressed = ExtResource("31_nb8qg")
 theme_override_styles/hover = ExtResource("32_jm6k4")
+shortcut = SubResource("Shortcut_qlo5j")
 expand_icon = true
 
 [node name="Button4" type="Button" parent="CanvasLayer/Funcs/Button row7" unique_id=1112392881]
@@ -541,6 +803,7 @@ theme_override_icons/icon = ExtResource("46_eboto")
 theme_override_styles/normal = ExtResource("36_lwve4")
 theme_override_styles/pressed = ExtResource("37_fp06i")
 theme_override_styles/hover = ExtResource("38_rmdx6")
+shortcut = SubResource("Shortcut_4t4d6")
 expand_icon = true
 
 [node name="Button row8" type="Control" parent="CanvasLayer/Funcs" unique_id=2046471093]
@@ -561,6 +824,7 @@ theme_override_icons/icon = ExtResource("47_3sn28")
 theme_override_styles/normal = ExtResource("36_lwve4")
 theme_override_styles/pressed = ExtResource("37_fp06i")
 theme_override_styles/hover = ExtResource("38_rmdx6")
+shortcut = SubResource("Shortcut_rkxdv")
 expand_icon = true
 
 [node name="Button2" type="Button" parent="CanvasLayer/Funcs/Button row8" unique_id=1848579148]
@@ -575,6 +839,7 @@ theme_override_icons/icon = ExtResource("48_5sb24")
 theme_override_styles/normal = ExtResource("30_k5kfa")
 theme_override_styles/pressed = ExtResource("31_nb8qg")
 theme_override_styles/hover = ExtResource("32_jm6k4")
+shortcut = SubResource("Shortcut_jchmb")
 expand_icon = true
 
 [node name="Button3" type="Button" parent="CanvasLayer/Funcs/Button row8" unique_id=607801738]
@@ -589,6 +854,7 @@ theme_override_icons/icon = ExtResource("49_53tpi")
 theme_override_styles/normal = ExtResource("36_lwve4")
 theme_override_styles/pressed = ExtResource("37_fp06i")
 theme_override_styles/hover = ExtResource("38_rmdx6")
+shortcut = SubResource("Shortcut_al5d3")
 expand_icon = true
 
 [node name="Button4" type="Button" parent="CanvasLayer/Funcs/Button row8" unique_id=1929784068]
@@ -603,48 +869,7 @@ theme_override_icons/icon = ExtResource("50_7vuoq")
 theme_override_styles/normal = ExtResource("36_lwve4")
 theme_override_styles/pressed = ExtResource("37_fp06i")
 theme_override_styles/hover = ExtResource("38_rmdx6")
-expand_icon = true
-
-[node name="Button row4" type="Control" parent="CanvasLayer/Funcs" unique_id=1603950116]
-anchors_preset = 0
-offset_top = 304.0
-offset_right = 40.0
-offset_bottom = 344.0
-
-[node name="Button" type="Button" parent="CanvasLayer/Funcs/Button row4" unique_id=328149937]
-layout_mode = 0
-offset_left = 16.0
-offset_top = -8.0
-offset_right = 74.0
-offset_bottom = 48.0
-theme = ExtResource("5_eqsmc")
-theme_override_constants/icon_max_width = 48
-theme_override_icons/icon = ExtResource("51_efusc")
-expand_icon = true
-
-[node name="Button2" type="Button" parent="CanvasLayer/Funcs/Button row4" unique_id=636088635]
-layout_mode = 0
-offset_left = 88.0
-offset_top = -8.0
-offset_right = 144.0
-offset_bottom = 48.0
-theme = ExtResource("5_eqsmc")
-theme_override_constants/icon_max_width = 48
-theme_override_icons/icon = ExtResource("52_bdkmg")
-expand_icon = true
-
-[node name="Button3" type="Button" parent="CanvasLayer/Funcs/Button row4" unique_id=321587721]
-layout_mode = 0
-offset_left = 160.0
-offset_top = -8.0
-offset_right = 216.0
-offset_bottom = 48.0
-theme = ExtResource("5_eqsmc")
-theme_override_constants/icon_max_width = 48
-theme_override_icons/icon = ExtResource("53_rubvf")
-theme_override_styles/normal = ExtResource("30_k5kfa")
-theme_override_styles/pressed = ExtResource("31_nb8qg")
-theme_override_styles/hover = ExtResource("32_jm6k4")
+shortcut = SubResource("Shortcut_fobdl")
 expand_icon = true
 
 [node name="Area2D" type="StaticBody2D" parent="CanvasLayer/Funcs" unique_id=1685963027]
@@ -652,8 +877,49 @@ z_as_relative = false
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CanvasLayer/Funcs/Area2D" unique_id=1894231026]
 z_as_relative = false
-position = Vector2(151, 539)
+position = Vector2(151, 504)
 shape = SubResource("RectangleShape2D_rubvf")
+
+[node name="Button" type="Button" parent="CanvasLayer" unique_id=1302299238]
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 128.0
+offset_bottom = 64.0
+theme = ExtResource("5_eqsmc")
+text = "Назад"
+alignment = 2
+expand_icon = true
+script = ExtResource("58_ot8u8")
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/Button" unique_id=1454203079]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 48.0
+offset_bottom = 48.0
+texture = ExtResource("59_42v5c")
+expand_mode = 2
+
+[node name="HSlider" type="HSlider" parent="CanvasLayer" unique_id=654416286]
+offset_left = 144.0
+offset_top = 24.0
+offset_right = 416.0
+offset_bottom = 56.0
+theme_override_styles/slider = ExtResource("60_42v5c")
+min_value = 1.0
+max_value = 10.0
+value = 1.0
+
+[node name="Label" type="Label" parent="CanvasLayer/HSlider" unique_id=1500103698]
+layout_mode = 0
+offset_left = 280.0
+offset_top = -8.0
+offset_right = 539.0
+offset_bottom = 63.0
+text = "Скорость линии
+Текущее значение: "
+label_settings = SubResource("LabelSettings_2j2qj")
+script = ExtResource("61_rkxdv")
 
 [node name="Intersections" type="Area2D" parent="." unique_id=711745039]
 unique_name_in_owner = true
@@ -671,7 +937,7 @@ collision_mask = 0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="border" unique_id=746036962]
 z_as_relative = false
-position = Vector2(24, 528)
+position = Vector2(-136, 528)
 shape = SubResource("RectangleShape2D_cts53")
 
 [node name="border2" type="StaticBody2D" parent="." unique_id=236746418]
@@ -680,9 +946,10 @@ collision_mask = 0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="border2" unique_id=442350306]
 z_as_relative = false
-position = Vector2(802, 0)
+position = Vector2(802, -146)
 shape = SubResource("RectangleShape2D_l0nf2")
 
+[connection signal="toggled" from="CanvasLayer/UI/CheckBox" to="." method="_draw_axis"]
 [connection signal="pressed" from="CanvasLayer/UI/Button" to="." method="_fire_pressed"]
 [connection signal="pressed" from="CanvasLayer/Funcs/Button row/Button" to="." method="_sin"]
 [connection signal="pressed" from="CanvasLayer/Funcs/Button row/Button2" to="." method="_cos"]
@@ -696,6 +963,10 @@ shape = SubResource("RectangleShape2D_l0nf2")
 [connection signal="pressed" from="CanvasLayer/Funcs/Button row3/Button2" to="." method="_qub"]
 [connection signal="pressed" from="CanvasLayer/Funcs/Button row3/Button3" to="." method="_ypow"]
 [connection signal="pressed" from="CanvasLayer/Funcs/Button row3/Button4" to="." method="_sqrt"]
+[connection signal="pressed" from="CanvasLayer/Funcs/Button row4/Button" to="." method="_qrt"]
+[connection signal="pressed" from="CanvasLayer/Funcs/Button row4/Button3" to="." method="_x"]
+[connection signal="pressed" from="CanvasLayer/Funcs/Button row4/Button4" to="." method="_brr"]
+[connection signal="pressed" from="CanvasLayer/Funcs/Button row4/Button5" to="." method="_brl"]
 [connection signal="pressed" from="CanvasLayer/Funcs/Button row5/Button" to="." method="_7"]
 [connection signal="pressed" from="CanvasLayer/Funcs/Button row5/Button2" to="." method="_8"]
 [connection signal="pressed" from="CanvasLayer/Funcs/Button row5/Button3" to="." method="_9"]
@@ -712,7 +983,7 @@ shape = SubResource("RectangleShape2D_l0nf2")
 [connection signal="pressed" from="CanvasLayer/Funcs/Button row8/Button2" to="." method="_0"]
 [connection signal="pressed" from="CanvasLayer/Funcs/Button row8/Button3" to="." method="_dot"]
 [connection signal="pressed" from="CanvasLayer/Funcs/Button row8/Button4" to="." method="_div"]
-[connection signal="pressed" from="CanvasLayer/Funcs/Button row4/Button" to="." method="_qrt"]
-[connection signal="pressed" from="CanvasLayer/Funcs/Button row4/Button2" to="." method="_yrt"]
-[connection signal="pressed" from="CanvasLayer/Funcs/Button row4/Button3" to="." method="_yrt"]
+[connection signal="pressed" from="CanvasLayer/Button" to="CanvasLayer/Button" method="_on_pressed"]
+[connection signal="value_changed" from="CanvasLayer/HSlider" to="." method="_on_h_slider_value_changed"]
+[connection signal="value_changed" from="CanvasLayer/HSlider" to="CanvasLayer/HSlider/Label" method="_on_h_slider_value_changed"]
 [connection signal="body_entered" from="Intersections" to="." method="_collided_with_obstacle"]

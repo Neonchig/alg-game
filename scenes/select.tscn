@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://dhirge5et0jat"]
 
 [ext_resource type="StyleBox" uid="uid://b0nsdyamu50va" path="res://style-boxes/bg/bg-white.tres" id="1_pfdvn"]
+[ext_resource type="Script" uid="uid://by5gxyd258bn2" path="res://scripts/select.gd" id="1_xkqyj"]
 [ext_resource type="StyleBox" uid="uid://c38mw2mlllfsr" path="res://style-boxes/bg/bg.tres" id="2_pfdvn"]
 [ext_resource type="Texture2D" uid="uid://cklmxilxotam1" path="res://textures/line-start.svg" id="3_16b7y"]
 [ext_resource type="FontFile" uid="uid://gl2vkpcyvxth" path="res://static/FeatureMono-Regular.ttf" id="4_88qxp"]
@@ -23,6 +24,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_xkqyj")
 
 [node name="Bg-flat" type="Panel" parent="." unique_id=1812992557]
 layout_mode = 0

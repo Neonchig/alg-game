@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://dvipvyf725r6x"]
+
+[ext_resource type="Script" uid="uid://cyna5ngqle4fs" path="res://scripts/cut.gd" id="1_ciybq"]
+[ext_resource type="StyleBox" uid="uid://b0nsdyamu50va" path="res://style-boxes/bg/bg-white.tres" id="1_riiu2"]
+[ext_resource type="StyleBox" uid="uid://c38mw2mlllfsr" path="res://style-boxes/bg/bg.tres" id="2_d65mq"]
+
+[node name="Control" type="Control" unique_id=87823474]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ciybq")
+
+[node name="Bg-flat" type="Panel" parent="." unique_id=1812992557]
+z_index = -1
+layout_mode = 0
+offset_left = -956.0
+offset_top = -613.0
+offset_right = 2884.0
+offset_bottom = 1691.0
+theme_override_styles/panel = ExtResource("1_riiu2")
+
+[node name="Bg-dotted" type="Panel" parent="." unique_id=685275913]
+z_index = -1
+layout_mode = 0
+offset_left = -956.0
+offset_top = -613.0
+offset_right = 2884.0
+offset_bottom = 1691.0
+theme_override_styles/panel = ExtResource("2_d65mq")
