@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://dsp37j5dpi64f"]
+
+[ext_resource type="Script" uid="uid://2b6h6b000w4o" path="res://scripts/draw_graph.gd" id="1_g3eks"]
+[ext_resource type="StyleBox" uid="uid://b0nsdyamu50va" path="res://style-boxes/bg/bg-white.tres" id="2_g3eks"]
+[ext_resource type="StyleBox" uid="uid://c38mw2mlllfsr" path="res://style-boxes/bg/bg.tres" id="3_g3eks"]
+[ext_resource type="FontFile" uid="uid://gl2vkpcyvxth" path="res://static/FeatureMono-Regular.ttf" id="4_i6lef"]
+[ext_resource type="StyleBox" uid="uid://d3oyhkx171k7" path="res://style-boxes/UI/text-bg.tres" id="5_g3eks"]
+[ext_resource type="Theme" uid="uid://bcmg4sewshom" path="res://themes/main.tres" id="6_mj5lg"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_vsb4k"]
+font_size = 64
+
+[node name="Control" type="Control" unique_id=206091360]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = 432.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_g3eks")
+
+[node name="Bg-flat" type="Panel" parent="." unique_id=387270816]
+layout_mode = 0
+offset_left = -956.0
+offset_top = -613.0
+offset_right = 2884.0
+offset_bottom = 1691.0
+theme_override_styles/panel = ExtResource("2_g3eks")
+
+[node name="Bg-dotted" type="Panel" parent="." unique_id=64486109]
+layout_mode = 0
+offset_left = -956.0
+offset_top = -613.0
+offset_right = 2884.0
+offset_bottom = 1691.0
+theme_override_styles/panel = ExtResource("3_g3eks")
+
+[node name="Label" type="Label" parent="." unique_id=139394830]
+z_index = 1
+layout_mode = 0
+offset_left = 728.0
+offset_top = 64.0
+offset_right = 1211.0
+offset_bottom = 172.0
+theme_override_fonts/font = ExtResource("4_i6lef")
+theme_override_styles/normal = ExtResource("5_g3eks")
+text = "Своя игра"
+label_settings = SubResource("LabelSettings_vsb4k")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button" type="Button" parent="." unique_id=826434280]
+z_index = 1
+layout_mode = 0
+offset_left = 856.0
+offset_top = 624.0
+offset_right = 1063.0
+offset_bottom = 677.0
+theme = ExtResource("6_mj5lg")
+action_mode = 0
+text = "Начать игру"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

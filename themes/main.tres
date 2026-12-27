@@ -1,0 +1,15 @@
+[gd_resource type="Theme" format=3 uid="uid://bcmg4sewshom"]
+
+[ext_resource type="FontFile" uid="uid://gl2vkpcyvxth" path="res://static/FeatureMono-Regular.ttf" id="1_i7eh4"]
+[ext_resource type="StyleBox" uid="uid://dryn2j2qu8h1d" path="res://style-boxes/buttons/start/button-hovered.tres" id="2_78ekx"]
+[ext_resource type="StyleBox" uid="uid://5ujh2abhyk4j" path="res://style-boxes/buttons/start/button-default.tres" id="2_78ylj"]
+[ext_resource type="StyleBox" uid="uid://c2u1ofkfeh4cp" path="res://style-boxes/buttons/start/button-pressed.tres" id="4_wc0q8"]
+[ext_resource type="StyleBox" uid="uid://d2wga4qglryp1" path="res://style-boxes/UI/expression_default.tres" id="5_7d6gw"]
+
+[resource]
+Button/fonts/font = ExtResource("1_i7eh4")
+Button/styles/hover = ExtResource("2_78ekx")
+Button/styles/normal = ExtResource("2_78ylj")
+Button/styles/pressed = ExtResource("4_wc0q8")
+Label/styles/focus = ExtResource("5_7d6gw")
+Label/styles/normal = ExtResource("5_7d6gw")

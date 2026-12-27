@@ -1,0 +1,718 @@
+[gd_scene format=3 uid="uid://b50ehxhbtu1y7"]
+
+[ext_resource type="StyleBox" uid="uid://b0nsdyamu50va" path="res://style-boxes/bg/bg-white.tres" id="1_lgaxe"]
+[ext_resource type="Script" uid="uid://ctoykxwwxh6ek" path="res://scripts/func_q3.gd" id="1_vb564"]
+[ext_resource type="StyleBox" uid="uid://c38mw2mlllfsr" path="res://style-boxes/bg/bg.tres" id="2_vb564"]
+[ext_resource type="Shader" uid="uid://bvvcngf66gla" path="res://scenes/func_q3.gdshader" id="3_ao8qg"]
+[ext_resource type="FontFile" uid="uid://gl2vkpcyvxth" path="res://static/FeatureMono-Regular.ttf" id="3_eqsmc"]
+[ext_resource type="StyleBox" uid="uid://crsi4t1sj84k4" path="res://style-boxes/UI/UI-container.tres" id="5_bc2vy"]
+[ext_resource type="Theme" uid="uid://bcmg4sewshom" path="res://themes/main.tres" id="5_eqsmc"]
+[ext_resource type="Texture2D" uid="uid://c7rb1yndpgfd4" path="res://textures/checkbox-checked.svg" id="6_34rxi"]
+[ext_resource type="Texture2D" uid="uid://bc2dkov2ol4fo" path="res://textures/checkbox-unchecked.svg" id="7_31p2q"]
+[ext_resource type="StyleBox" uid="uid://xlhm3bmmeae" path="res://style-boxes/buttons/fire/fire-default.tres" id="10_jjcyq"]
+[ext_resource type="StyleBox" uid="uid://dgc4a1veumf8" path="res://style-boxes/buttons/fire/fire-pressed.tres" id="11_cnk5b"]
+[ext_resource type="StyleBox" uid="uid://m76sp3f8qdh3" path="res://style-boxes/buttons/fire/fire-hovered.tres" id="12_qjd8o"]
+[ext_resource type="StyleBox" uid="uid://5ujh2abhyk4j" path="res://style-boxes/buttons/start/button-default.tres" id="13_jjcyq"]
+[ext_resource type="Texture2D" uid="uid://bhk2ua4tx2i3e" path="res://textures/math-buttons-tex/sin.png" id="13_upjak"]
+[ext_resource type="Texture2D" uid="uid://d0idnhb6q6k6j" path="res://textures/math-buttons-tex/cos.png" id="14_rubvf"]
+[ext_resource type="Texture2D" uid="uid://33t6cyibeib2" path="res://textures/math-buttons-tex/tan.png" id="15_cts53"]
+[ext_resource type="Texture2D" uid="uid://bape3tnfdfsk4" path="res://textures/math-buttons-tex/cot.png" id="17_l0nf2"]
+[ext_resource type="Texture2D" uid="uid://cecna3fuyy272" path="res://textures/math-buttons-tex/arcsin.png" id="18_cuqpn"]
+[ext_resource type="Texture2D" uid="uid://d33oxdb731ytx" path="res://textures/math-buttons-tex/arccos.png" id="19_sf5pk"]
+[ext_resource type="Texture2D" uid="uid://civr5fw6qy667" path="res://textures/math-buttons-tex/arctan.png" id="20_x65b2"]
+[ext_resource type="Texture2D" uid="uid://crmw3uc2ep2hp" path="res://textures/math-buttons-tex/arccot.png" id="21_ot8u8"]
+[ext_resource type="Texture2D" uid="uid://c4n1j7rpevs4x" path="res://textures/math-buttons-tex/sqr.png" id="22_42v5c"]
+[ext_resource type="StyleBox" uid="uid://b3al1gby6yed1" path="res://style-boxes/buttons/2-sym-math/2sm-default.tres" id="23_rkxdv"]
+[ext_resource type="StyleBox" uid="uid://b521vfqy06s07" path="res://style-boxes/buttons/2-sym-math/2sm-pressed.tres" id="24_2j2qj"]
+[ext_resource type="StyleBox" uid="uid://oti4t18t5lun" path="res://style-boxes/buttons/2-sym-math/2sm-hovered.tres" id="25_fobdl"]
+[ext_resource type="Texture2D" uid="uid://crlhyksw2bjyk" path="res://textures/math-buttons-tex/qub.png" id="26_m6r3e"]
+[ext_resource type="Texture2D" uid="uid://d0sn1g1nqr01k" path="res://textures/math-buttons-tex/y-pow.png" id="27_4t4d6"]
+[ext_resource type="Texture2D" uid="uid://183gqdgqau8n" path="res://textures/math-buttons-tex/sqrt.png" id="28_n50p6"]
+[ext_resource type="Texture2D" uid="uid://cvncv1r8olxq3" path="res://textures/math-buttons-tex/basic/7.png" id="29_qlo5j"]
+[ext_resource type="StyleBox" uid="uid://bnxwelmv3ykm1" path="res://style-boxes/buttons/1-sym-math/1sm-default.tres" id="30_k5kfa"]
+[ext_resource type="StyleBox" uid="uid://c8ql0ntvjo26i" path="res://style-boxes/buttons/1-sym-math/1sm-pressed.tres" id="31_nb8qg"]
+[ext_resource type="StyleBox" uid="uid://dd2gltqhqnbwx" path="res://style-boxes/buttons/1-sym-math/1sm-hovered.tres" id="32_jm6k4"]
+[ext_resource type="Texture2D" uid="uid://48xkv21xv8r6" path="res://textures/math-buttons-tex/basic/8.png" id="33_0vgww"]
+[ext_resource type="Texture2D" uid="uid://d00v4xpkl1iw5" path="res://textures/math-buttons-tex/basic/9.png" id="34_2sl68"]
+[ext_resource type="Texture2D" uid="uid://cifd6wop8ne5" path="res://textures/math-buttons-tex/basic/add.png" id="35_17h6r"]
+[ext_resource type="StyleBox" uid="uid://dknev15dwjlrr" path="res://style-boxes/buttons/1sm-ops/1sm-default.tres" id="36_lwve4"]
+[ext_resource type="StyleBox" uid="uid://b478x5cg2toqf" path="res://style-boxes/buttons/1sm-ops/1sm-pressed.tres" id="37_fp06i"]
+[ext_resource type="StyleBox" uid="uid://cqd83q7ikuioc" path="res://style-boxes/buttons/1sm-ops/1sm-hovered.tres" id="38_rmdx6"]
+[ext_resource type="Texture2D" uid="uid://cb8q5orq82qhy" path="res://textures/math-buttons-tex/basic/4.png" id="39_aryh5"]
+[ext_resource type="Texture2D" uid="uid://bo25ox2gkcmbj" path="res://textures/math-buttons-tex/basic/5.png" id="40_xn7s1"]
+[ext_resource type="Texture2D" uid="uid://b5oko3vnijic7" path="res://textures/math-buttons-tex/basic/6.png" id="41_lnm6s"]
+[ext_resource type="Texture2D" uid="uid://d3ipdbli3n212" path="res://textures/math-buttons-tex/basic/sub.png" id="42_4562q"]
+[ext_resource type="Texture2D" uid="uid://bwxji1hlf7y60" path="res://textures/math-buttons-tex/basic/1.png" id="43_euuqj"]
+[ext_resource type="Texture2D" uid="uid://brxb652uk70be" path="res://textures/math-buttons-tex/basic/2.png" id="44_weo5f"]
+[ext_resource type="Texture2D" uid="uid://cgxvfo0ejfaq" path="res://textures/math-buttons-tex/basic/3.png" id="45_o81ng"]
+[ext_resource type="Texture2D" uid="uid://dr7kqwlpsd02w" path="res://textures/math-buttons-tex/basic/mul.png" id="46_eboto"]
+[ext_resource type="Texture2D" uid="uid://cs8fxcpcitxcu" path="res://textures/math-buttons-tex/basic/bsp.png" id="47_3sn28"]
+[ext_resource type="Texture2D" uid="uid://bysshk4if4dk4" path="res://textures/math-buttons-tex/basic/0.png" id="48_5sb24"]
+[ext_resource type="Texture2D" uid="uid://x3sthyy2l5a7" path="res://textures/math-buttons-tex/basic/dot.png" id="49_53tpi"]
+[ext_resource type="Texture2D" uid="uid://wbbtvvjgiw3h" path="res://textures/math-buttons-tex/basic/div.png" id="50_7vuoq"]
+[ext_resource type="Texture2D" uid="uid://d0t34fsmswtrx" path="res://textures/math-buttons-tex/qrt.png" id="51_efusc"]
+[ext_resource type="Texture2D" uid="uid://bksmaobbttsby" path="res://textures/math-buttons-tex/yrt.png" id="52_bdkmg"]
+[ext_resource type="Texture2D" uid="uid://dgqeetuykfyn4" path="res://textures/math-buttons-tex/basic/x.png" id="53_rubvf"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ao8qg"]
+shader = ExtResource("3_ao8qg")
+shader_parameter/hole = Vector4(0, 0, 0, 0)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_t6xwo"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_a34o4"]
+font = ExtResource("3_eqsmc")
+font_size = 20
+
+[sub_resource type="LabelSettings" id="LabelSettings_ruxhu"]
+font = ExtResource("3_eqsmc")
+font_size = 24
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_upjak"]
+size = Vector2(1618, 66)
+
+[sub_resource type="LabelSettings" id="LabelSettings_857k7"]
+font = ExtResource("3_eqsmc")
+font_size = 32
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rubvf"]
+size = Vector2(306, 1082)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_cqjag"]
+radius = 4.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cts53"]
+size = Vector2(8, 1024)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_l0nf2"]
+size = Vector2(1628, 8)
+
+[node name="FuncQ3" type="Node2D" unique_id=2139139872]
+script = ExtResource("1_vb564")
+
+[node name="Bg-flat" type="Panel" parent="." unique_id=1975762609]
+z_index = -1
+offset_left = -956.0
+offset_top = -613.0
+offset_right = 2884.0
+offset_bottom = 1691.0
+theme_override_styles/panel = ExtResource("1_lgaxe")
+
+[node name="BgDotted" type="Panel" parent="." unique_id=824002287]
+unique_name_in_owner = true
+z_index = -1
+material = SubResource("ShaderMaterial_ao8qg")
+offset_left = -960.0
+offset_top = -616.0
+offset_right = 2880.0
+offset_bottom = 1688.0
+theme_override_styles/panel = ExtResource("2_vb564")
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=417226276]
+
+[node name="Player" type="CollisionShape2D" parent="CharacterBody2D" unique_id=18218287]
+unique_name_in_owner = true
+position = Vector2(-24, -24)
+shape = SubResource("CircleShape2D_t6xwo")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=876970557]
+
+[node name="UI" type="Panel" parent="CanvasLayer" unique_id=1608770649]
+unique_name_in_owner = true
+z_index = -1
+offset_top = 1016.0
+offset_right = 1616.0
+offset_bottom = 1080.0
+theme_override_styles/panel = ExtResource("5_bc2vy")
+
+[node name="CheckBox" type="CheckBox" parent="CanvasLayer/UI" unique_id=1338507164]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 8.0
+offset_right = 216.0
+offset_bottom = 56.0
+theme_override_constants/icon_max_width = 16
+theme_override_icons/checked = ExtResource("6_34rxi")
+theme_override_icons/unchecked = ExtResource("7_31p2q")
+
+[node name="Label" type="Label" parent="CanvasLayer/UI" unique_id=1151864178]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 12.0
+offset_right = 208.0
+offset_bottom = 55.0
+text = "Показывать оси
+координат"
+label_settings = SubResource("LabelSettings_a34o4")
+
+[node name="ExpressionLabel" type="Label" parent="CanvasLayer/UI" unique_id=1495887721]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 384.0
+offset_top = 12.0
+offset_right = 1504.0
+offset_bottom = 52.0
+theme = ExtResource("5_eqsmc")
+label_settings = SubResource("LabelSettings_ruxhu")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button" type="Button" parent="CanvasLayer/UI" unique_id=1949434426]
+layout_mode = 0
+offset_left = 1520.0
+offset_top = 12.0
+offset_right = 1600.0
+offset_bottom = 52.0
+theme_override_fonts/font = ExtResource("3_eqsmc")
+theme_override_styles/normal = ExtResource("10_jjcyq")
+theme_override_styles/pressed = ExtResource("11_cnk5b")
+theme_override_styles/hover = ExtResource("12_qjd8o")
+text = "Огонь!"
+
+[node name="Area2D" type="StaticBody2D" parent="CanvasLayer/UI" unique_id=1692339062]
+z_as_relative = false
+collision_mask = 65534
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CanvasLayer/UI/Area2D" unique_id=699787032]
+z_as_relative = false
+position = Vector2(807, 31)
+shape = SubResource("RectangleShape2D_upjak")
+
+[node name="Funcs" type="Panel" parent="CanvasLayer" unique_id=1501490164]
+unique_name_in_owner = true
+z_index = 1
+offset_left = 1616.0
+offset_right = 1920.0
+offset_bottom = 1080.0
+theme_override_styles/panel = ExtResource("5_bc2vy")
+
+[node name="Label" type="Label" parent="CanvasLayer/Funcs" unique_id=1713869064]
+layout_mode = 0
+offset_top = 16.0
+offset_right = 296.0
+offset_bottom = 80.0
+text = "Функции"
+label_settings = SubResource("LabelSettings_857k7")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button row" type="Control" parent="CanvasLayer/Funcs" unique_id=386847812]
+anchors_preset = 0
+offset_top = 88.0
+offset_right = 40.0
+offset_bottom = 128.0
+
+[node name="Button" type="Button" parent="CanvasLayer/Funcs/Button row" unique_id=211364411]
+layout_mode = 0
+offset_left = 16.0
+offset_top = -8.0
+offset_right = 72.0
+offset_bottom = 48.0
+theme = ExtResource("5_eqsmc")
+theme_override_constants/icon_max_width = 48
+theme_override_icons/icon = ExtResource("13_upjak")
+expand_icon = true
+
+[node name="Button2" type="Button" parent="CanvasLayer/Funcs/Button row" unique_id=1924406882]
+layout_mode = 0
+offset_left = 88.0
+offset_top = -8.0
+offset_right = 144.0
+offset_bottom = 48.0
+theme = ExtResource("5_eqsmc")
+theme_override_constants/icon_max_width = 48
+theme_override_icons/icon = ExtResource("14_rubvf")
+expand_icon = true
+
+[node name="Button3" type="Button" parent="CanvasLayer/Funcs/Button row" unique_id=1118623479]
+layout_mode = 0
+offset_left = 160.0
+offset_top = -8.0
+offset_right = 216.0
+offset_bottom = 48.0
+theme = ExtResource("5_eqsmc")
+theme_override_constants/icon_max_width = 48
+theme_override_icons/icon = ExtResource("15_cts53")
+theme_override_styles/normal = ExtResource("13_jjcyq")
+expand_icon = true
+
+[node name="Button4" type="Button" parent="CanvasLayer/Funcs/Button row" unique_id=503942781]
+layout_mode = 0
+offset_left = 232.0
+offset_top = -8.0
+offset_right = 288.0
+offset_bottom = 48.0
+theme = ExtResource("5_eqsmc")
+theme_override_constants/icon_max_width = 48
+theme_override_icons/icon = ExtResource("17_l0nf2")
+expand_icon = true
+
+[node name="Button row2" type="Control" parent="CanvasLayer/Funcs" unique_id=922849472]
+anchors_preset = 0
+offset_top = 160.0
+offset_right = 40.0
+offset_bottom = 200.0
+
+[node name="Button" type="Button" parent="CanvasLayer/Funcs/Button row2" unique_id=349667761]
+layout_mode = 0
+offset_left = 16.0
+offset_top = -8.0
+offset_right = 74.0
+offset_bottom = 48.0
+theme = ExtResource("5_eqsmc")
+theme_override_constants/icon_max_width = 48
+theme_override_icons/icon = ExtResource("18_cuqpn")
+expand_icon = true
+
+[node name="Button2" type="Button" parent="CanvasLayer/Funcs/Button row2" unique_id=1364257214]
+layout_mode = 0
+offset_left = 88.0
+offset_top = -8.0
+offset_right = 144.0
+offset_bottom = 48.0
+theme = ExtResource("5_eqsmc")
+theme_override_constants/icon_max_width = 48
+theme_override_icons/icon = ExtResource("19_sf5pk")
+expand_icon = true
+
+[node name="Button3" type="Button" parent="CanvasLayer/Funcs/Button row2" unique_id=937006269]
+layout_mode = 0
+offset_left = 160.0
+offset_top = -8.0
+offset_right = 216.0
+offset_bottom = 48.0
+theme = ExtResource("5_eqsmc")
+theme_override_constants/icon_max_width = 48
+theme_override_icons/icon = ExtResource("20_x65b2")
+theme_override_styles/normal = ExtResource("13_jjcyq")
+expand_icon = true
+
+[node name="Button4" type="Button" parent="CanvasLayer/Funcs/Button row2" unique_id=116296999]
+layout_mode = 0
+offset_left = 232.0
+offset_top = -8.0
+offset_right = 290.0
+offset_bottom = 48.0
+theme = ExtResource("5_eqsmc")
+theme_override_constants/icon_max_width = 48
+theme_override_icons/icon = ExtResource("21_ot8u8")
+expand_icon = true
+
+[node name="Button row3" type="Control" parent="CanvasLayer/Funcs" unique_id=295023371]
+anchors_preset = 0
+offset_top = 232.0
+offset_right = 40.0
+offset_bottom = 272.0
+
+[node name="Button" type="Button" parent="CanvasLayer/Funcs/Button row3" unique_id=928476800]
+layout_mode = 0
+offset_left = 16.0
+offset_top = -8.0
+offset_right = 74.0
+offset_bottom = 48.0
+theme = ExtResource("5_eqsmc")
+theme_override_constants/icon_max_width = 48
+theme_override_icons/icon = ExtResource("22_42v5c")
+theme_override_styles/normal = ExtResource("23_rkxdv")
+theme_override_styles/pressed = ExtResource("24_2j2qj")
+theme_override_styles/hover = ExtResource("25_fobdl")
+expand_icon = true
+
+[node name="Button2" type="Button" parent="CanvasLayer/Funcs/Button row3" unique_id=585939971]
+layout_mode = 0
+offset_left = 88.0
+offset_top = -8.0
+offset_right = 144.0
+offset_bottom = 48.0
+theme = ExtResource("5_eqsmc")
+theme_override_constants/icon_max_width = 48
+theme_override_icons/icon = ExtResource("26_m6r3e")
+theme_override_styles/normal = ExtResource("23_rkxdv")
+theme_override_styles/pressed = ExtResource("24_2j2qj")
+theme_override_styles/hover = ExtResource("25_fobdl")
+expand_icon = true
+
+[node name="Button3" type="Button" parent="CanvasLayer/Funcs/Button row3" unique_id=1520028027]
+layout_mode = 0
+offset_left = 160.0
+offset_top = -8.0
+offset_right = 216.0
+offset_bottom = 48.0
+theme = ExtResource("5_eqsmc")
+theme_override_constants/icon_max_width = 48
+theme_override_icons/icon = ExtResource("27_4t4d6")
+theme_override_styles/normal = ExtResource("23_rkxdv")
+theme_override_styles/pressed = ExtResource("24_2j2qj")
+theme_override_styles/hover = ExtResource("25_fobdl")
+expand_icon = true
+
+[node name="Button4" type="Button" parent="CanvasLayer/Funcs/Button row3" unique_id=1164906822]
+layout_mode = 0
+offset_left = 232.0
+offset_top = -8.0
+offset_right = 288.0
+offset_bottom = 48.0
+theme = ExtResource("5_eqsmc")
+theme_override_constants/icon_max_width = 48
+theme_override_icons/icon = ExtResource("28_n50p6")
+expand_icon = true
+
+[node name="Button row5" type="Control" parent="CanvasLayer/Funcs" unique_id=368854705]
+anchors_preset = 0
+offset_top = 392.0
+offset_right = 40.0
+offset_bottom = 432.0
+
+[node name="Button" type="Button" parent="CanvasLayer/Funcs/Button row5" unique_id=839850374]
+layout_mode = 0
+offset_left = 16.0
+offset_top = -8.0
+offset_right = 74.0
+offset_bottom = 48.0
+theme = ExtResource("5_eqsmc")
+theme_override_constants/icon_max_width = 48
+theme_override_icons/icon = ExtResource("29_qlo5j")
+theme_override_styles/normal = ExtResource("30_k5kfa")
+theme_override_styles/pressed = ExtResource("31_nb8qg")
+theme_override_styles/hover = ExtResource("32_jm6k4")
+expand_icon = true
+
+[node name="Button2" type="Button" parent="CanvasLayer/Funcs/Button row5" unique_id=1478317771]
+layout_mode = 0
+offset_left = 88.0
+offset_top = -8.0
+offset_right = 144.0
+offset_bottom = 48.0
+theme = ExtResource("5_eqsmc")
+theme_override_constants/icon_max_width = 48
+theme_override_icons/icon = ExtResource("33_0vgww")
+theme_override_styles/normal = ExtResource("30_k5kfa")
+theme_override_styles/pressed = ExtResource("31_nb8qg")
+theme_override_styles/hover = ExtResource("32_jm6k4")
+expand_icon = true
+
+[node name="Button3" type="Button" parent="CanvasLayer/Funcs/Button row5" unique_id=91504952]
+layout_mode = 0
+offset_left = 160.0
+offset_top = -8.0
+offset_right = 216.0
+offset_bottom = 48.0
+theme = ExtResource("5_eqsmc")
+theme_override_constants/icon_max_width = 48
+theme_override_icons/icon = ExtResource("34_2sl68")
+theme_override_styles/normal = ExtResource("30_k5kfa")
+theme_override_styles/pressed = ExtResource("31_nb8qg")
+theme_override_styles/hover = ExtResource("32_jm6k4")
+expand_icon = true
+
+[node name="Button4" type="Button" parent="CanvasLayer/Funcs/Button row5" unique_id=1830862193]
+layout_mode = 0
+offset_left = 232.0
+offset_top = -8.0
+offset_right = 288.0
+offset_bottom = 48.0
+theme = ExtResource("5_eqsmc")
+theme_override_constants/icon_max_width = 48
+theme_override_icons/icon = ExtResource("35_17h6r")
+theme_override_styles/normal = ExtResource("36_lwve4")
+theme_override_styles/pressed = ExtResource("37_fp06i")
+theme_override_styles/hover = ExtResource("38_rmdx6")
+expand_icon = true
+
+[node name="Button row6" type="Control" parent="CanvasLayer/Funcs" unique_id=303988711]
+anchors_preset = 0
+offset_top = 464.0
+offset_right = 40.0
+offset_bottom = 504.0
+
+[node name="Button" type="Button" parent="CanvasLayer/Funcs/Button row6" unique_id=1890407676]
+layout_mode = 0
+offset_left = 16.0
+offset_top = -8.0
+offset_right = 74.0
+offset_bottom = 48.0
+theme = ExtResource("5_eqsmc")
+theme_override_constants/icon_max_width = 48
+theme_override_icons/icon = ExtResource("39_aryh5")
+theme_override_styles/normal = ExtResource("30_k5kfa")
+theme_override_styles/pressed = ExtResource("31_nb8qg")
+theme_override_styles/hover = ExtResource("32_jm6k4")
+expand_icon = true
+
+[node name="Button2" type="Button" parent="CanvasLayer/Funcs/Button row6" unique_id=599582161]
+layout_mode = 0
+offset_left = 88.0
+offset_top = -8.0
+offset_right = 144.0
+offset_bottom = 48.0
+theme = ExtResource("5_eqsmc")
+theme_override_constants/icon_max_width = 48
+theme_override_icons/icon = ExtResource("40_xn7s1")
+theme_override_styles/normal = ExtResource("30_k5kfa")
+theme_override_styles/pressed = ExtResource("31_nb8qg")
+theme_override_styles/hover = ExtResource("32_jm6k4")
+expand_icon = true
+
+[node name="Button3" type="Button" parent="CanvasLayer/Funcs/Button row6" unique_id=919420716]
+layout_mode = 0
+offset_left = 160.0
+offset_top = -8.0
+offset_right = 216.0
+offset_bottom = 48.0
+theme = ExtResource("5_eqsmc")
+theme_override_constants/icon_max_width = 48
+theme_override_icons/icon = ExtResource("41_lnm6s")
+theme_override_styles/normal = ExtResource("30_k5kfa")
+theme_override_styles/pressed = ExtResource("31_nb8qg")
+theme_override_styles/hover = ExtResource("32_jm6k4")
+expand_icon = true
+
+[node name="Button4" type="Button" parent="CanvasLayer/Funcs/Button row6" unique_id=668321228]
+layout_mode = 0
+offset_left = 232.0
+offset_top = -8.0
+offset_right = 288.0
+offset_bottom = 48.0
+theme = ExtResource("5_eqsmc")
+theme_override_constants/icon_max_width = 48
+theme_override_icons/icon = ExtResource("42_4562q")
+theme_override_styles/normal = ExtResource("36_lwve4")
+theme_override_styles/pressed = ExtResource("37_fp06i")
+theme_override_styles/hover = ExtResource("38_rmdx6")
+expand_icon = true
+
+[node name="Button row7" type="Control" parent="CanvasLayer/Funcs" unique_id=1674259734]
+anchors_preset = 0
+offset_top = 536.0
+offset_right = 40.0
+offset_bottom = 576.0
+
+[node name="Button" type="Button" parent="CanvasLayer/Funcs/Button row7" unique_id=905789824]
+layout_mode = 0
+offset_left = 16.0
+offset_top = -8.0
+offset_right = 74.0
+offset_bottom = 48.0
+theme = ExtResource("5_eqsmc")
+theme_override_constants/icon_max_width = 48
+theme_override_icons/icon = ExtResource("43_euuqj")
+theme_override_styles/normal = ExtResource("30_k5kfa")
+theme_override_styles/pressed = ExtResource("31_nb8qg")
+theme_override_styles/hover = ExtResource("32_jm6k4")
+expand_icon = true
+
+[node name="Button2" type="Button" parent="CanvasLayer/Funcs/Button row7" unique_id=538528489]
+layout_mode = 0
+offset_left = 88.0
+offset_top = -8.0
+offset_right = 144.0
+offset_bottom = 48.0
+theme = ExtResource("5_eqsmc")
+theme_override_constants/icon_max_width = 48
+theme_override_icons/icon = ExtResource("44_weo5f")
+theme_override_styles/normal = ExtResource("30_k5kfa")
+theme_override_styles/pressed = ExtResource("31_nb8qg")
+theme_override_styles/hover = ExtResource("32_jm6k4")
+expand_icon = true
+
+[node name="Button3" type="Button" parent="CanvasLayer/Funcs/Button row7" unique_id=1477681820]
+layout_mode = 0
+offset_left = 160.0
+offset_top = -8.0
+offset_right = 216.0
+offset_bottom = 48.0
+theme = ExtResource("5_eqsmc")
+theme_override_constants/icon_max_width = 48
+theme_override_icons/icon = ExtResource("45_o81ng")
+theme_override_styles/normal = ExtResource("30_k5kfa")
+theme_override_styles/pressed = ExtResource("31_nb8qg")
+theme_override_styles/hover = ExtResource("32_jm6k4")
+expand_icon = true
+
+[node name="Button4" type="Button" parent="CanvasLayer/Funcs/Button row7" unique_id=1112392881]
+layout_mode = 0
+offset_left = 232.0
+offset_top = -8.0
+offset_right = 288.0
+offset_bottom = 48.0
+theme = ExtResource("5_eqsmc")
+theme_override_constants/icon_max_width = 48
+theme_override_icons/icon = ExtResource("46_eboto")
+theme_override_styles/normal = ExtResource("36_lwve4")
+theme_override_styles/pressed = ExtResource("37_fp06i")
+theme_override_styles/hover = ExtResource("38_rmdx6")
+expand_icon = true
+
+[node name="Button row8" type="Control" parent="CanvasLayer/Funcs" unique_id=2046471093]
+anchors_preset = 0
+offset_top = 608.0
+offset_right = 40.0
+offset_bottom = 648.0
+
+[node name="Button" type="Button" parent="CanvasLayer/Funcs/Button row8" unique_id=2073455301]
+layout_mode = 0
+offset_left = 16.0
+offset_top = -8.0
+offset_right = 74.0
+offset_bottom = 48.0
+theme = ExtResource("5_eqsmc")
+theme_override_constants/icon_max_width = 48
+theme_override_icons/icon = ExtResource("47_3sn28")
+theme_override_styles/normal = ExtResource("36_lwve4")
+theme_override_styles/pressed = ExtResource("37_fp06i")
+theme_override_styles/hover = ExtResource("38_rmdx6")
+expand_icon = true
+
+[node name="Button2" type="Button" parent="CanvasLayer/Funcs/Button row8" unique_id=1848579148]
+layout_mode = 0
+offset_left = 88.0
+offset_top = -8.0
+offset_right = 144.0
+offset_bottom = 48.0
+theme = ExtResource("5_eqsmc")
+theme_override_constants/icon_max_width = 48
+theme_override_icons/icon = ExtResource("48_5sb24")
+theme_override_styles/normal = ExtResource("30_k5kfa")
+theme_override_styles/pressed = ExtResource("31_nb8qg")
+theme_override_styles/hover = ExtResource("32_jm6k4")
+expand_icon = true
+
+[node name="Button3" type="Button" parent="CanvasLayer/Funcs/Button row8" unique_id=607801738]
+layout_mode = 0
+offset_left = 160.0
+offset_top = -8.0
+offset_right = 216.0
+offset_bottom = 48.0
+theme = ExtResource("5_eqsmc")
+theme_override_constants/icon_max_width = 48
+theme_override_icons/icon = ExtResource("49_53tpi")
+theme_override_styles/normal = ExtResource("36_lwve4")
+theme_override_styles/pressed = ExtResource("37_fp06i")
+theme_override_styles/hover = ExtResource("38_rmdx6")
+expand_icon = true
+
+[node name="Button4" type="Button" parent="CanvasLayer/Funcs/Button row8" unique_id=1929784068]
+layout_mode = 0
+offset_left = 232.0
+offset_top = -8.0
+offset_right = 288.0
+offset_bottom = 48.0
+theme = ExtResource("5_eqsmc")
+theme_override_constants/icon_max_width = 48
+theme_override_icons/icon = ExtResource("50_7vuoq")
+theme_override_styles/normal = ExtResource("36_lwve4")
+theme_override_styles/pressed = ExtResource("37_fp06i")
+theme_override_styles/hover = ExtResource("38_rmdx6")
+expand_icon = true
+
+[node name="Button row4" type="Control" parent="CanvasLayer/Funcs" unique_id=1603950116]
+anchors_preset = 0
+offset_top = 304.0
+offset_right = 40.0
+offset_bottom = 344.0
+
+[node name="Button" type="Button" parent="CanvasLayer/Funcs/Button row4" unique_id=328149937]
+layout_mode = 0
+offset_left = 16.0
+offset_top = -8.0
+offset_right = 74.0
+offset_bottom = 48.0
+theme = ExtResource("5_eqsmc")
+theme_override_constants/icon_max_width = 48
+theme_override_icons/icon = ExtResource("51_efusc")
+expand_icon = true
+
+[node name="Button2" type="Button" parent="CanvasLayer/Funcs/Button row4" unique_id=636088635]
+layout_mode = 0
+offset_left = 88.0
+offset_top = -8.0
+offset_right = 144.0
+offset_bottom = 48.0
+theme = ExtResource("5_eqsmc")
+theme_override_constants/icon_max_width = 48
+theme_override_icons/icon = ExtResource("52_bdkmg")
+expand_icon = true
+
+[node name="Button3" type="Button" parent="CanvasLayer/Funcs/Button row4" unique_id=321587721]
+layout_mode = 0
+offset_left = 160.0
+offset_top = -8.0
+offset_right = 216.0
+offset_bottom = 48.0
+theme = ExtResource("5_eqsmc")
+theme_override_constants/icon_max_width = 48
+theme_override_icons/icon = ExtResource("53_rubvf")
+theme_override_styles/normal = ExtResource("30_k5kfa")
+theme_override_styles/pressed = ExtResource("31_nb8qg")
+theme_override_styles/hover = ExtResource("32_jm6k4")
+expand_icon = true
+
+[node name="Area2D" type="StaticBody2D" parent="CanvasLayer/Funcs" unique_id=1685963027]
+z_as_relative = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CanvasLayer/Funcs/Area2D" unique_id=1894231026]
+z_as_relative = false
+position = Vector2(151, 539)
+shape = SubResource("RectangleShape2D_rubvf")
+
+[node name="Intersections" type="Area2D" parent="." unique_id=711745039]
+unique_name_in_owner = true
+z_as_relative = false
+collision_mask = 65535
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Intersections" unique_id=242920639]
+z_as_relative = false
+shape = SubResource("CircleShape2D_cqjag")
+
+[node name="border" type="StaticBody2D" parent="." unique_id=897552813]
+z_as_relative = false
+position = Vector2(-24, -24)
+collision_mask = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="border" unique_id=746036962]
+z_as_relative = false
+position = Vector2(24, 528)
+shape = SubResource("RectangleShape2D_cts53")
+
+[node name="border2" type="StaticBody2D" parent="." unique_id=236746418]
+z_as_relative = false
+collision_mask = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="border2" unique_id=442350306]
+z_as_relative = false
+position = Vector2(802, 0)
+shape = SubResource("RectangleShape2D_l0nf2")
+
+[connection signal="pressed" from="CanvasLayer/UI/Button" to="." method="_fire_pressed"]
+[connection signal="pressed" from="CanvasLayer/Funcs/Button row/Button" to="." method="_sin"]
+[connection signal="pressed" from="CanvasLayer/Funcs/Button row/Button2" to="." method="_cos"]
+[connection signal="pressed" from="CanvasLayer/Funcs/Button row/Button3" to="." method="_tan"]
+[connection signal="pressed" from="CanvasLayer/Funcs/Button row/Button4" to="." method="_cot"]
+[connection signal="pressed" from="CanvasLayer/Funcs/Button row2/Button" to="." method="_arcsin"]
+[connection signal="pressed" from="CanvasLayer/Funcs/Button row2/Button2" to="." method="_arcos"]
+[connection signal="pressed" from="CanvasLayer/Funcs/Button row2/Button3" to="." method="_arctan"]
+[connection signal="pressed" from="CanvasLayer/Funcs/Button row2/Button4" to="." method="_arccot"]
+[connection signal="pressed" from="CanvasLayer/Funcs/Button row3/Button" to="." method="_sqr"]
+[connection signal="pressed" from="CanvasLayer/Funcs/Button row3/Button2" to="." method="_qub"]
+[connection signal="pressed" from="CanvasLayer/Funcs/Button row3/Button3" to="." method="_ypow"]
+[connection signal="pressed" from="CanvasLayer/Funcs/Button row3/Button4" to="." method="_sqrt"]
+[connection signal="pressed" from="CanvasLayer/Funcs/Button row5/Button" to="." method="_7"]
+[connection signal="pressed" from="CanvasLayer/Funcs/Button row5/Button2" to="." method="_8"]
+[connection signal="pressed" from="CanvasLayer/Funcs/Button row5/Button3" to="." method="_9"]
+[connection signal="pressed" from="CanvasLayer/Funcs/Button row5/Button4" to="." method="_add"]
+[connection signal="pressed" from="CanvasLayer/Funcs/Button row6/Button" to="." method="_4"]
+[connection signal="pressed" from="CanvasLayer/Funcs/Button row6/Button2" to="." method="_5"]
+[connection signal="pressed" from="CanvasLayer/Funcs/Button row6/Button3" to="." method="_6"]
+[connection signal="pressed" from="CanvasLayer/Funcs/Button row6/Button4" to="." method="_sub"]
+[connection signal="pressed" from="CanvasLayer/Funcs/Button row7/Button" to="." method="_1"]
+[connection signal="pressed" from="CanvasLayer/Funcs/Button row7/Button2" to="." method="_2"]
+[connection signal="pressed" from="CanvasLayer/Funcs/Button row7/Button3" to="." method="_3"]
+[connection signal="pressed" from="CanvasLayer/Funcs/Button row7/Button4" to="." method="_mul"]
+[connection signal="pressed" from="CanvasLayer/Funcs/Button row8/Button" to="." method="_backspace"]
+[connection signal="pressed" from="CanvasLayer/Funcs/Button row8/Button2" to="." method="_0"]
+[connection signal="pressed" from="CanvasLayer/Funcs/Button row8/Button3" to="." method="_dot"]
+[connection signal="pressed" from="CanvasLayer/Funcs/Button row8/Button4" to="." method="_div"]
+[connection signal="pressed" from="CanvasLayer/Funcs/Button row4/Button" to="." method="_qrt"]
+[connection signal="pressed" from="CanvasLayer/Funcs/Button row4/Button2" to="." method="_yrt"]
+[connection signal="pressed" from="CanvasLayer/Funcs/Button row4/Button3" to="." method="_yrt"]
+[connection signal="body_entered" from="Intersections" to="." method="_collided_with_obstacle"]

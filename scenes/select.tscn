@@ -1,0 +1,289 @@
+[gd_scene format=3 uid="uid://dhirge5et0jat"]
+
+[ext_resource type="StyleBox" uid="uid://b0nsdyamu50va" path="res://style-boxes/bg/bg-white.tres" id="1_pfdvn"]
+[ext_resource type="StyleBox" uid="uid://c38mw2mlllfsr" path="res://style-boxes/bg/bg.tres" id="2_pfdvn"]
+[ext_resource type="Texture2D" uid="uid://cklmxilxotam1" path="res://textures/line-start.svg" id="3_16b7y"]
+[ext_resource type="FontFile" uid="uid://gl2vkpcyvxth" path="res://static/FeatureMono-Regular.ttf" id="4_88qxp"]
+[ext_resource type="Texture2D" uid="uid://ctasolhf0bdis" path="res://textures/line.svg" id="5_hxwf8"]
+[ext_resource type="Texture2D" uid="uid://dooem1o51c4q6" path="res://textures/line-pressed.svg" id="6_kfpbd"]
+[ext_resource type="Texture2D" uid="uid://c3cgh77ip7imp" path="res://textures/line-hovered.svg" id="7_apggc"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_xaore"]
+font = ExtResource("4_88qxp")
+font_size = 32
+
+[sub_resource type="LabelSettings" id="LabelSettings_ihe5a"]
+font = ExtResource("4_88qxp")
+font_size = 32
+
+[node name="Control" type="Control" unique_id=87823474]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Bg-flat" type="Panel" parent="." unique_id=1812992557]
+layout_mode = 0
+offset_left = -956.0
+offset_top = -613.0
+offset_right = 2884.0
+offset_bottom = 1691.0
+theme_override_styles/panel = ExtResource("1_pfdvn")
+
+[node name="Bg-dotted" type="Panel" parent="." unique_id=685275913]
+layout_mode = 0
+offset_left = -956.0
+offset_top = -613.0
+offset_right = 2884.0
+offset_bottom = 1691.0
+theme_override_styles/panel = ExtResource("2_pfdvn")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1753489519]
+layout_mode = 0
+offset_left = 36.0
+offset_top = -8.0
+offset_right = 548.0
+offset_bottom = 248.0
+texture = ExtResource("3_16b7y")
+
+[node name="Label" type="Label" parent="TextureRect" unique_id=1741576804]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 32.0
+offset_right = 448.0
+offset_bottom = 224.0
+text = "Функции и
+их графики"
+label_settings = SubResource("LabelSettings_xaore")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureButton" type="TextureButton" parent="TextureRect" unique_id=586912823]
+layout_mode = 0
+offset_left = 392.0
+offset_right = 904.0
+offset_bottom = 256.0
+texture_normal = ExtResource("5_hxwf8")
+texture_pressed = ExtResource("6_kfpbd")
+texture_hover = ExtResource("7_apggc")
+stretch_mode = 4
+
+[node name="Label" type="Label" parent="TextureRect/TextureButton" unique_id=771552875]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 32.0
+offset_right = 480.0
+offset_bottom = 240.0
+text = "Label 1"
+label_settings = SubResource("LabelSettings_ihe5a")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureButton2" type="TextureButton" parent="TextureRect" unique_id=1327163632]
+layout_mode = 0
+offset_left = 840.0
+offset_right = 1352.0
+offset_bottom = 256.0
+texture_normal = ExtResource("5_hxwf8")
+texture_pressed = ExtResource("6_kfpbd")
+texture_hover = ExtResource("7_apggc")
+stretch_mode = 4
+
+[node name="Label" type="Label" parent="TextureRect/TextureButton2" unique_id=582446734]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 32.0
+offset_right = 480.0
+offset_bottom = 240.0
+text = "Label 2"
+label_settings = SubResource("LabelSettings_ihe5a")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureButton3" type="TextureButton" parent="TextureRect" unique_id=968879396]
+layout_mode = 0
+offset_left = 1288.0
+offset_right = 1800.0
+offset_bottom = 256.0
+texture_normal = ExtResource("5_hxwf8")
+texture_pressed = ExtResource("6_kfpbd")
+texture_hover = ExtResource("7_apggc")
+stretch_mode = 4
+
+[node name="Label" type="Label" parent="TextureRect/TextureButton3" unique_id=291491693]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 32.0
+offset_right = 480.0
+offset_bottom = 240.0
+text = "Label 3"
+label_settings = SubResource("LabelSettings_ihe5a")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureRect2" type="TextureRect" parent="." unique_id=516902548]
+layout_mode = 0
+offset_left = 36.0
+offset_top = 384.0
+offset_right = 548.0
+offset_bottom = 640.0
+texture = ExtResource("3_16b7y")
+
+[node name="Label" type="Label" parent="TextureRect2" unique_id=917520454]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 32.0
+offset_right = 448.0
+offset_bottom = 224.0
+text = "Иррациональные
+числа"
+label_settings = SubResource("LabelSettings_xaore")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureButton" type="TextureButton" parent="TextureRect2" unique_id=1277428143]
+layout_mode = 0
+offset_left = 392.0
+offset_right = 904.0
+offset_bottom = 256.0
+texture_normal = ExtResource("5_hxwf8")
+texture_pressed = ExtResource("6_kfpbd")
+texture_hover = ExtResource("7_apggc")
+stretch_mode = 4
+
+[node name="Label" type="Label" parent="TextureRect2/TextureButton" unique_id=146132467]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 32.0
+offset_right = 480.0
+offset_bottom = 240.0
+text = "Label 1"
+label_settings = SubResource("LabelSettings_ihe5a")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureButton2" type="TextureButton" parent="TextureRect2" unique_id=1097745146]
+layout_mode = 0
+offset_left = 840.0
+offset_right = 1352.0
+offset_bottom = 256.0
+texture_normal = ExtResource("5_hxwf8")
+texture_pressed = ExtResource("6_kfpbd")
+texture_hover = ExtResource("7_apggc")
+stretch_mode = 4
+
+[node name="Label" type="Label" parent="TextureRect2/TextureButton2" unique_id=1426745300]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 32.0
+offset_right = 480.0
+offset_bottom = 240.0
+text = "Label 1"
+label_settings = SubResource("LabelSettings_ihe5a")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureButton3" type="TextureButton" parent="TextureRect2" unique_id=243363012]
+layout_mode = 0
+offset_left = 1288.0
+offset_right = 1800.0
+offset_bottom = 256.0
+texture_normal = ExtResource("5_hxwf8")
+texture_pressed = ExtResource("6_kfpbd")
+texture_hover = ExtResource("7_apggc")
+stretch_mode = 4
+
+[node name="Label" type="Label" parent="TextureRect2/TextureButton3" unique_id=1769334616]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 32.0
+offset_right = 480.0
+offset_bottom = 240.0
+text = "Label 1"
+label_settings = SubResource("LabelSettings_ihe5a")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureRect3" type="TextureRect" parent="." unique_id=384227543]
+layout_mode = 0
+offset_left = 36.0
+offset_top = 816.0
+offset_right = 548.0
+offset_bottom = 1072.0
+texture = ExtResource("3_16b7y")
+
+[node name="Label" type="Label" parent="TextureRect3" unique_id=1512540230]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 32.0
+offset_right = 448.0
+offset_bottom = 224.0
+text = "Прочее"
+label_settings = SubResource("LabelSettings_xaore")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureButton" type="TextureButton" parent="TextureRect3" unique_id=1773862935]
+layout_mode = 0
+offset_left = 392.0
+offset_right = 904.0
+offset_bottom = 256.0
+texture_normal = ExtResource("5_hxwf8")
+texture_pressed = ExtResource("6_kfpbd")
+texture_hover = ExtResource("7_apggc")
+stretch_mode = 4
+
+[node name="Label" type="Label" parent="TextureRect3/TextureButton" unique_id=985581136]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 32.0
+offset_right = 480.0
+offset_bottom = 240.0
+text = "Label 1"
+label_settings = SubResource("LabelSettings_ihe5a")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureButton2" type="TextureButton" parent="TextureRect3" unique_id=1812640316]
+layout_mode = 0
+offset_left = 840.0
+offset_right = 1352.0
+offset_bottom = 256.0
+texture_normal = ExtResource("5_hxwf8")
+texture_pressed = ExtResource("6_kfpbd")
+texture_hover = ExtResource("7_apggc")
+stretch_mode = 4
+
+[node name="Label" type="Label" parent="TextureRect3/TextureButton2" unique_id=1844702076]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 32.0
+offset_right = 480.0
+offset_bottom = 240.0
+text = "Label 1"
+label_settings = SubResource("LabelSettings_ihe5a")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureButton3" type="TextureButton" parent="TextureRect3" unique_id=2027635406]
+layout_mode = 0
+offset_left = 1288.0
+offset_right = 1800.0
+offset_bottom = 256.0
+texture_normal = ExtResource("5_hxwf8")
+texture_pressed = ExtResource("6_kfpbd")
+texture_hover = ExtResource("7_apggc")
+stretch_mode = 4
+
+[node name="Label" type="Label" parent="TextureRect3/TextureButton3" unique_id=1732488567]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 32.0
+offset_right = 480.0
+offset_bottom = 240.0
+text = "Label 1"
+label_settings = SubResource("LabelSettings_ihe5a")
+horizontal_alignment = 1
+vertical_alignment = 1

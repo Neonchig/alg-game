@@ -1,0 +1,8 @@
+[gd_resource type="StyleBoxTexture" format=3 uid="uid://c38mw2mlllfsr"]
+
+[ext_resource type="Texture2D" uid="uid://bt2j3qgv0x6k" path="res://textures/bg.svg" id="1_l6sae"]
+
+[resource]
+texture = ExtResource("1_l6sae")
+axis_stretch_horizontal = 1
+axis_stretch_vertical = 1
